@@ -24,7 +24,7 @@ jobs:
   build:
     name: Build & Verify Config Editor
     runs-on: ubuntu-latest
-    # 仅在官方主仓库自动触发；任何仓库管理员均可手动点击 workflow_dispatch 触发，避免普通 Fork 用户误跑覆盖报告
+    # 仅在官方主仓库自动触发；任何仓库管理员均可手动点击 workflow_dispatch 触发，避免普通 Fork 用户误跑覆盖报告 
     if: github.event_name == 'workflow_dispatch' || github.repository == 'sansan0/TrendRadar'
     steps:
       - name: Checkout repository
